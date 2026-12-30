@@ -1,180 +1,232 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CMD — Digital Studio</title>
-  <meta name="description" content="CMD is a digital studio offering social media design and growth, content strategy, branding, graphic design, video editing and website development.">
-  <link rel="icon" type="image/svg+xml" href="assets/Curve.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Schibsted+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafaf8">
+  <meta name="description" content="CMD is an independent digital studio working across brand identity, content, and web design. Explore selected work and start a project.">
+  <!-- Set the studio inbox here before publishing. A blank value keeps email drafts unaddressed. -->
+  <meta name="studio-email" content="">
+  <title>CMD — Independent Digital Studio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/cmd.svg">
+  <link rel="preload" as="font" type="font/woff2" href="assets/dm-sans-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/bricolage-bold.woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body id="top">
-  <header class="site-header" id="site-header">
-    <div class="container header-inner">
-      <a class="logo" href="#top" aria-label="CMD">
-        <img src="assets/Curve.svg" alt="" width="2853" height="2205">
-      </a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="diagonal" viewBox="0 0 24 24">
+      <path d="M4.5 19.5 19 5M5 5h14v14"/>
+    </symbol>
+    <symbol id="down" viewBox="0 0 24 24">
+      <path d="M12 2.75v18M4 13l8 8 8-8"/>
+    </symbol>
+    <symbol id="cross" viewBox="0 0 24 24">
+      <path d="m5 5 14 14M5 19 19 5"/>
+    </symbol>
+  </svg>
+  <a class="skip" href="#work">Skip to work</a>
 
-      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
-        <span class="menu-toggle-box" aria-hidden="true">
-          <span class="menu-toggle-label">Menu</span>
-          <span class="menu-toggle-icon"></span>
-        </span>
-      </button>
-
-      <nav class="site-nav" id="nav-menu" aria-label="Primary">
-        <ul>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#work">Work</a></li>
-          <li><a href="#process">Process</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
+  <header class="mast wrap">
+    <a class="brand" href="#top" aria-label="CMD home">
+      <img src="assets/cmd.svg" width="36" height="36" alt="">CMD
+    </a>
+    <nav id="nav" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+    </nav>
+    <div class="actions">
+      <a href="#contact" class="pill" data-inquiry><span>Let’s talk</span> <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+      <button class="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
     </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="container hero-inner">
-        <h1 class="headline">
-          <span class="headline-line">We help you grow with</span>
-          <span class="service-block" aria-hidden="true">
-            <span class="service-track">
-              <span class="service-item">Social Media</span>
-              <span class="service-item">Content Strategy</span>
-              <span class="service-item">Branding</span>
-              <span class="service-item">Graphic Design</span>
-              <span class="service-item">Video Editing</span>
-              <span class="service-item">Website Development</span>
-            </span>
+    <section class="hero wrap" aria-label="Introduction">
+      <div class="headline">
+        <h1>
+          <span class="lead">We help you grow with</span>
+          <span class="reel" aria-hidden="true">
+            <span class="word current">Social Media</span>
+            <span class="word">Content Strategy</span>
+            <span class="word">Branding</span>
+            <span class="word">Graphic Design</span>
+            <span class="word">Video Editing</span>
+            <span class="word">Website Development</span>
           </span>
-          <span class="sr-only">We help you grow with Social Media, Content Strategy, Branding, Graphic Design, Video Editing and Website Development.</span>
+          <span class="sr-only">social media, content strategy, branding, graphic design, video editing and website development.</span>
         </h1>
-
-        <a class="cta" href="mailto:hello@your-email.com?subject=New%20project">Start your project</a>
+      </div>
+      <div class="intro">
+        <p>CMD is an independent digital studio working across brand identity, content, and web design.</p>
+        <a class="text-link" href="#work">Selected work <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
       </div>
     </section>
 
-    <section class="section" id="services">
-      <div class="container">
-        <h2>Services</h2>
-        <ul class="services-list">
-          <li>
-            <h3>Social Media</h3>
-            <p>Design and growth for your channels.</p>
-          </li>
-          <li>
-            <h3>Content Strategy</h3>
-            <p>Plans that make your content work.</p>
-          </li>
-          <li>
-            <h3>Branding</h3>
-            <p>A clear identity, start to finish.</p>
-          </li>
-          <li>
-            <h3>Graphic Design</h3>
-            <p>Visuals that carry your message.</p>
-          </li>
-          <li>
-            <h3>Video Editing</h3>
-            <p>Cut, color, and pacing that hold attention.</p>
-          </li>
-          <li>
-            <h3>Website Development</h3>
-            <p>Sites that load fast and convert.</p>
-          </li>
-        </ul>
+    <section id="work" class="portfolio wrap" aria-label="Selected work">
+      <article class="project pace">
+        <a href="assets/pace.webp" aria-haspopup="dialog" aria-label="Explore Pace">
+          <div class="photo">
+            <img src="assets/pace.webp" alt="A sprinter in red against a streak of olive green" width="1402" height="1122" fetchpriority="high">
+            <div class="pace-logo" aria-hidden="true">
+              <svg viewBox="0 0 111 76" fill="currentColor">
+                <path d="M0 76 29 4h16L16 76zm25 0L54 4h19L44 76zm28 0L82 4h26L79 76z"/>
+              </svg>Pace
+            </div>
+          </div>
+          <div class="caption">
+            <h2>Pace</h2><p>Brand identity, Campaign</p>
+            <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
+          </div>
+        </a>
+        <p class="description" hidden>How do you show speed in a still image? For this running label, we pulled the angle of a sprinter’s stride into the wordmark. Three slashes carry that rhythm from race posters to social posts.</p>
+      </article>
+
+      <article class="project forma">
+        <a href="assets/forma.webp" aria-haspopup="dialog" aria-label="Explore Forma">
+          <div class="photo">
+            <img src="assets/forma.webp" alt="Brushed silver headphones with an ivory leather cushion" width="1402" height="1122" fetchpriority="high">
+            <div class="forma-logo" aria-hidden="true"><svg viewBox="0 0 50 50" fill="currentColor">
+              <path d="M1 49V24Q1 1 24 1H49Q49 15 35 15H15V35Q15 49 1 49ZM18 36V18H41Q40 33 25 33H21L18 36Z"/>
+            </svg>Forma</div>
+          </div>
+          <div class="caption">
+            <h2>Forma</h2><p>Art direction, Website</p>
+            <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
+          </div>
+        </a>
+        <p class="description" hidden>A product page for headphones starts with a close look at how they feel. Soft leather meets machined aluminum in a series of tight crops, with a compact wordmark shaped by the curve of the earcup.</p>
+      </article>
+
+      <article class="project sola">
+        <a href="assets/sola.webp" aria-haspopup="dialog" aria-label="Explore Sola">
+          <div class="photo">
+            <img src="assets/sola.webp" alt="Sola blood orange soda cans surrounded by slices of citrus" width="1402" height="1122" loading="lazy">
+          </div>
+          <div class="caption">
+            <h2>Sola</h2><p>Packaging, Social media</p>
+            <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
+          </div>
+        </a>
+        <p class="description" hidden>The brief for Sola was to make a cold can look like a hot afternoon. A cream wordmark wraps around the can, while hard shadows and saturated citrus colors tie the packaging to the launch imagery.</p>
+      </article>
+
+      <article class="project lume">
+        <a href="assets/lume.webp" aria-haspopup="dialog" aria-label="Explore Lume">
+          <div class="photo">
+            <img src="assets/lume.webp" alt="Light through a glass Lume perfume bottle on forest moss" width="1402" height="1122" loading="lazy">
+          </div>
+          <div class="caption">
+            <h2>Lume</h2><p>Brand identity, Art direction</p>
+            <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
+          </div>
+        </a>
+        <p class="description" hidden>What does a walk through the woods smell like? Amber light and damp moss give this fragrance a setting. We spaced the lettering across the glass to let the forest show through the name.</p>
+      </article>
+    </section>
+
+    <section id="services" class="section wrap">
+      <h2>Services</h2>
+      <div class="offerings">
+        <details>
+          <summary>Brand identity</summary>
+          <p>We define how your brand looks and sounds, from the wordmark and color palette to the guidelines your team uses every day.</p>
+        </details>
+        <details>
+          <summary>Web design &amp; development</summary>
+          <p>We map the pages, prototype the experience, and build a responsive site. You get a working website and a handover that shows you how to keep it current.</p>
+        </details>
+        <details>
+          <summary>Content strategy</summary>
+          <p>We identify the questions your audience asks, turn them into recurring themes, and put the right formats and channels on a publishing calendar.</p>
+        </details>
+        <details>
+          <summary>Social media</summary>
+          <p>We design posts, stories, and repeatable templates. We use audience response to decide what to try in the next round.</p>
+        </details>
+        <details>
+          <summary>Graphic design</summary>
+          <p>We carry your identity into packaging, posters, presentations, and campaign artwork, with finished files for print and digital use.</p>
+        </details>
+        <details>
+          <summary>Video editing</summary>
+          <p>We cut footage into short films, ads, and social clips, then refine the color, sound, and captions for each platform.</p>
+        </details>
       </div>
     </section>
 
-    <section class="section" id="work">
-      <div class="container">
-        <h2>Work</h2>
-        <div class="work-list">
-          <article class="work-row">
-            <div class="work-thumb" role="img" aria-label="Placeholder: replace with your project image">
-              <span>Project 1</span>
-            </div>
-            <div class="work-meta">
-              <span class="work-name">Project 1</span>
-              <span class="work-type">Replace with a real project.</span>
-            </div>
-          </article>
-          <article class="work-row">
-            <div class="work-thumb" role="img" aria-label="Placeholder: replace with your project image">
-              <span>Project 2</span>
-            </div>
-            <div class="work-meta">
-              <span class="work-name">Project 2</span>
-              <span class="work-type">Replace with a real project.</span>
-            </div>
-          </article>
-          <article class="work-row">
-            <div class="work-thumb" role="img" aria-label="Placeholder: replace with your project image">
-              <span>Project 3</span>
-            </div>
-            <div class="work-meta">
-              <span class="work-name">Project 3</span>
-              <span class="work-type">Replace with a real project.</span>
-            </div>
-          </article>
-          <article class="work-row">
-            <div class="work-thumb" role="img" aria-label="Placeholder: replace with your project image">
-              <span>Project 4</span>
-            </div>
-            <div class="work-meta">
-              <span class="work-name">Project 4</span>
-              <span class="work-type">Replace with a real project.</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="process">
-      <div class="container">
-        <h2>Process</h2>
-        <ol class="process-list">
-          <li>
-            <span class="process-num">01</span>
-            <span class="process-name">Talk</span>
-          </li>
-          <li>
-            <span class="process-num">02</span>
-            <span class="process-name">Plan</span>
-          </li>
-          <li>
-            <span class="process-num">03</span>
-            <span class="process-name">Create</span>
-          </li>
-          <li>
-            <span class="process-num">04</span>
-            <span class="process-name">Launch</span>
-          </li>
+    <section id="process" class="section wrap">
+      <h2>Process</h2>
+      <div class="journey">
+        <svg class="thread horizontal" viewBox="0 0 1200 146" preserveAspectRatio="none" aria-hidden="true">
+          <path id="thread-path" pathLength="1"
+            d="M3 93C37 92 157 83 171 53C186 20 54 17 65 87C75 148 197 93 163 48C129 3 81 87 126 115C168 141 222 65 186 38C149 10 101 127 73 103C43 76 105 14 166 89C191 120 215 101 252 85
+            C294 67 364 72 378 60C422 23 338 16 328 77C319 130 384 120 438 75C506 18 437 7 418 66C395 140 482 120 539 76C597 31 550 20 532 63C512 112 567 122 618 80
+            C653 51 668 35 698 77S746 124 780 74S831 37 862 75S907 100 944 88
+            C985 75 1035 104 1100 76Q1145 57 1188 13Q1172 16 1143 15Q1172 16 1188 13Q1184 34 1185 56"/>
+        </svg>
+        <svg class="thread vertical" viewBox="0 0 146 1200" preserveAspectRatio="none" aria-hidden="true">
+          <use href="#thread-path" transform="translate(146 0) rotate(90)"/>
+        </svg>
+        <ol class="steps">
+          <li><h3>Talk</h3><p>Tell us what’s changing, who you’re trying to reach, and where you’re stuck.</p></li>
+          <li><h3>Plan</h3><p>We agree on a creative direction, a list of deliverables, and a timeline.</p></li>
+          <li><h3>Create</h3><p>You see the work early. We test it in context and refine the details together.</p></li>
+          <li><h3>Launch</h3><p>We check the final work, help you go live, and hand over the files and guides.</p></li>
         </ol>
-      </div>
-    </section>
-
-    <section class="section" id="contact">
-      <div class="container">
-        <h2>Have a project in mind?</h2>
-        <a class="contact-email" href="mailto:hello@your-email.com?subject=New%20project">hello@your-email.com</a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <img class="footer-logo" src="assets/Curve.svg" alt="" width="2853" height="2205">
-      <p>© <span id="year">2026</span> CMD. All rights reserved.</p>
+  <footer id="contact" class="wrap">
+    <h2><a href="mailto:?subject=New%20project" data-inquiry>Let’s <em>talk.</em><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a></h2>
+    <div class="base">
+      <span>© <span id="year">2026</span> CMD Studio</span>
+      <button class="motion" type="button" aria-pressed="true" aria-label="Site motion" hidden>
+        <svg aria-hidden="true" viewBox="0 0 20 20">
+          <path d="M2 10q4-14 8 0t8 0" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        </svg>
+        <span>Motion on</span>
+      </button>
+      <a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <dialog id="case" aria-labelledby="project-title">
+    <button class="close" type="button" aria-label="Close project" autofocus><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    <div class="case-inner">
+      <div class="art"></div>
+      <div class="case-copy">
+        <div aria-live="polite" aria-atomic="true">
+          <p class="case-count"></p>
+          <h2 id="project-title"></h2>
+          <p class="case-services"></p>
+          <p class="case-text"></p>
+        </div>
+        <button type="button" class="text-link next">Next project <svg class="icon" aria-hidden="true"><use href="#down"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="inquiry" aria-labelledby="inquiry-title">
+    <button class="close" type="button" aria-label="Close inquiry"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    <form id="brief">
+      <h2 id="inquiry-title">Let’s <em>talk.</em></h2>
+      <label for="service">What do you need?</label>
+      <select id="service" name="service" autofocus>
+        <option>New project</option>
+      </select>
+      <label for="details">Tell us about your project</label>
+      <textarea id="details" name="details" maxlength="1200" rows="4" required placeholder="What are you making, and when do you need it?"></textarea>
+      <div class="form-buttons">
+        <button type="submit" class="pill"><span>Open email</span> <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></button>
+        <button type="button" class="text-link copy">Copy brief</button>
+      </div>
+      <p class="form-note">This preview opens an email draft without a recipient.</p>
+      <p id="feedback" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
 </body>
 </html>
-HTMLEOF
-echo done

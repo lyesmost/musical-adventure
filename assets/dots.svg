@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" fill="none">
+  <g stroke="#254ccc" stroke-linecap="round" stroke-width="1.45" stroke-dasharray=".05 9.5">
+    <path opacity="0.020" stroke-dashoffset="0" d="M-20 300C228 365 294 18 545 108S845 287 1040 276"/>
+    <path opacity="0.029" stroke-dashoffset="4" d="M-20 293C228 364 294 27 545 113S845 284 1040 268"/>
+    <path opacity="0.041" stroke-dashoffset="0" d="M-20 286C228 363 294 36 545 117S845 281 1040 259"/>
+    <path opacity="0.055" stroke-dashoffset="4" d="M-20 279C228 362 294 44 545 122S845 278 1040 251"/>
+    <path opacity="0.069" stroke-dashoffset="0" d="M-20 273C228 361 294 53 545 127S845 275 1040 242"/>
+    <path opacity="0.083" stroke-dashoffset="4" d="M-20 266C228 360 294 62 545 132S845 272 1040 234"/>
+    <path opacity="0.097" stroke-dashoffset="0" d="M-20 259C228 358 294 71 545 136S845 269 1040 226"/>
+    <path opacity="0.111" stroke-dashoffset="4" d="M-20 252C228 357 294 79 545 141S845 266 1040 217"/>
+    <path opacity="0.124" stroke-dashoffset="0" d="M-20 245C228 356 294 88 545 146S845 263 1040 209"/>
+    <path opacity="0.136" stroke-dashoffset="4" d="M-20 238C228 355 294 97 545 150S845 260 1040 201"/>
+    <path opacity="0.147" stroke-dashoffset="0" d="M-20 232C228 354 294 106 545 155S845 257 1040 192"/>
+    <path opacity="0.156" stroke-dashoffset="4" d="M-20 225C228 353 294 115 545 160S845 254 1040 184"/>
+    <path opacity="0.164" stroke-dashoffset="0" d="M-20 218C228 352 294 123 545 165S845 251 1040 175"/>
+    <path opacity="0.170" stroke-dashoffset="4" d="M-20 211C228 351 294 132 545 169S845 248 1040 167"/>
+    <path opacity="0.174" stroke-dashoffset="0" d="M-20 204C228 350 294 141 545 174S845 245 1040 159"/>
+    <path opacity="0.176" stroke-dashoffset="4" d="M-20 197C228 349 294 150 545 179S845 242 1040 150"/>
+    <path opacity="0.176" stroke-dashoffset="0" d="M-20 191C228 347 294 158 545 183S845 240 1040 142"/>
+    <path opacity="0.174" stroke-dashoffset="4" d="M-20 184C228 346 294 167 545 188S845 237 1040 133"/>
+    <path opacity="0.170" stroke-dashoffset="0" d="M-20 177C228 345 294 176 545 193S845 234 1040 125"/>
+    <path opacity="0.164" stroke-dashoffset="4" d="M-20 170C228 344 294 185 545 197S845 231 1040 117"/>
+    <path opacity="0.156" stroke-dashoffset="0" d="M-20 163C228 343 294 193 545 202S845 228 1040 108"/>
+    <path opacity="0.147" stroke-dashoffset="4" d="M-20 156C228 342 294 202 545 207S845 225 1040 100"/>
+    <path opacity="0.136" stroke-dashoffset="0" d="M-20 150C228 341 294 211 545 212S845 222 1040 91"/>
+    <path opacity="0.124" stroke-dashoffset="4" d="M-20 143C228 340 294 220 545 216S845 219 1040 83"/>
+    <path opacity="0.111" stroke-dashoffset="0" d="M-20 136C228 339 294 229 545 221S845 216 1040 75"/>
+    <path opacity="0.097" stroke-dashoffset="4" d="M-20 129C228 338 294 237 545 226S845 213 1040 66"/>
+    <path opacity="0.083" stroke-dashoffset="0" d="M-20 122C228 336 294 246 545 230S845 210 1040 58"/>
+    <path opacity="0.069" stroke-dashoffset="4" d="M-20 115C228 335 294 255 545 235S845 207 1040 50"/>
+    <path opacity="0.055" stroke-dashoffset="0" d="M-20 109C228 334 294 264 545 240S845 204 1040 41"/>
+    <path opacity="0.041" stroke-dashoffset="4" d="M-20 102C228 333 294 272 545 245S845 201 1040 33"/>
+    <path opacity="0.029" stroke-dashoffset="0" d="M-20 95C228 332 294 281 545 249S845 198 1040 24"/>
+    <path opacity="0.020" stroke-dashoffset="4" d="M-20 88C228 331 294 290 545 254S845 195 1040 16"/>
+  </g>
+</svg>
